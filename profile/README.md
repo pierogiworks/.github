@@ -10,6 +10,7 @@ Pierogi Works is a tiny indie studio — apps, games, and digital tools that fee
 
 | | |
 |---|---|
+| [**.github**](https://github.com/pierogiworks/.github) | Organization profile and shared GitHub community files. |
 | [**clunk**](https://github.com/pierogiworks/clunk) | Fast, local, keyboard-driven todo list. Projects, fuzzy search, reorderable lists, and daily/weekly/monthly digests. Pure Go, zero dependencies. |
 | [**ohmyzsh-theme-generator**](https://github.com/pierogiworks/ohmyzsh-theme-generator) | Browser-based visual generator for Oh My Zsh prompt themes. |
 | [**pierogi-works-docs**](https://github.com/pierogiworks/pierogi-works-docs) | Internal studio guide — brand rules, voice, visuals, assets, and shared practice. |
